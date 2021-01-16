@@ -1,0 +1,4 @@
+* rotld.ro (14-03-2022)
+* hosting from clausweb payed for 3 years (15-01-2024)
+* info.shaqodoon.ro built on sites.google.com hosted on google drive on karlamaria.boga@gmail.com
+* info domain defined in DNS Zone on cloudflare under infopower.srl@gmail.com user
