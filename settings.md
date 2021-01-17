@@ -3,5 +3,5 @@
 * info.shaqodoon.ro built on sites.google.com hosted on google drive on karlamaria.boga@gmail.com
 * info domain defined in DNS Zone on cloudflare under infopower.srl@gmail.com user
 * automated the deploy with buddy.works for BETA and PROD over FTP
-  ** BETA -- user shaqodoon
-  ** PROD -- user proddeploy
+  * BETA -- user shaqodoon
+  * PROD -- user proddeploy
