@@ -7,3 +7,8 @@
 * automated the deploy with buddy.works for BETA and PROD over FTP
   * BETA -- user shaqodoon
   * PROD -- user proddeploy
+* defined api.shaqodoon.ro
+* defined info.shaqodoon.ro
+* defined ftp.shaqodoon.ro
+* created database
+* deployed the api on prod
